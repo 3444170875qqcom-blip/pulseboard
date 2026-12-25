@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.3444170875qqcom-blip/pulseboard",
+  "title": "PulseBoard",
+  "description": "Local-first cotton-paper daily planner, progress board & wax-seal letter reminder plugin for AI coding agents (Antigravity, Cursor, VS Code, Claude Code, Codex).",
+  "version": "5.4.0",
+  "websiteUrl": "https://pulseboard.8892026.xyz",
+  "repository": {
+    "url": "https://github.com/3444170875qqcom-blip/pulseboard",
+    "source": "github"
+  }
+}
